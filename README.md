@@ -89,7 +89,7 @@ this README is only for humans browsing the GitHub repo.
 
 ## License
 
-This project is released under the [MIT License](./LICENSE).
+This project is released under the [MITNC-1.0 License](./LICENSE).
 
 ## Acknowledgments
 
